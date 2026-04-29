@@ -14,8 +14,8 @@ Created by: Mohammad Saad Iqbal
 
 Academic Context:
 This project was developed as a formal assignment for:
-*   Teacher: [Teacher Name Placeholder]
-*   Course: [Course Name Placeholder]
+*   Teacher: Adil Paracha
+*   Course:  Strategic Management Control
 *   Course Code: [Course Code Placeholder]
 *   Institution: COMSATS University Islamabad, Management Sciences Department
 
