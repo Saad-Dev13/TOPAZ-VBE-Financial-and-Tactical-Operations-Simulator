@@ -63,12 +63,12 @@ A robust, tick-based simulation that calculates daily operations including:
 
 1.  Clone the repository to your local machine:
     ```bash
-    git clone https://github.com/yourusername/topaz-vbe.git
+    git clone https://github.com/Saad-Dev13/TOPAZ-VBE-Financial-and-Tactical-Operations-Simulator.git
     ```
 
 2.  Navigate into the project directory:
     ```bash
-    cd topaz-vbe
+    cd TOPAZ-VBE-Financial-and-Tactical-Operations-Simulator
     ```
 
 3.  Install all required dependencies:
@@ -93,10 +93,11 @@ A robust, tick-based simulation that calculates daily operations including:
 The application uses browser `localStorage` to persist your simulation data. If you have run an older version of the project, or if the simulation state becomes inconsistent, you may experience a "white screen" or TypeError.
 *   **Solution**: Navigate to the "Setup" page and click the "RESET ALL DATA" button. This will clear the cache and restore factory settings.
 
-### 2. Tailwind CSS v4 Compatibility
-This project utilizes the early-access Tailwind CSS v4 architecture via the `@tailwindcss/postcss` plugin.
-*   **Issue**: If styles appear broken or missing, ensure that your PostCSS configuration is correctly picking up the plugin. 
-*   **Fix**: Verify that `postcss.config.js` includes `require('@tailwindcss/postcss')`.
+### 2. Tailwind CSS v4 / Vite 500 Error
+This project utilizes Tailwind CSS v4 with the `@tailwindcss/vite` plugin.
+*   **Issue**: You might encounter a "500 Internal Server Error" in the browser console during development, often citing `Cannot apply unknown utility class`.
+*   **Cause**: Tailwind v4 is strict about custom utilities used with `@apply`. Custom classes like `win95-outset` must be defined using the `@utility` directive rather than standard CSS classes to be recognized by the compiler.
+*   **Fix**: Ensure all custom utilities in `src/index.css` are defined using `@utility`. This has been addressed in the current version.
 
 ### 3. Chart Rendering
 The Analytics page requires at least 2 days of simulation data to draw lines on the graph.

@@ -24,26 +24,24 @@
   --font-mono: "Courier New", "Consolas", monospace;
 }
 
-@layer utilities {
-  .win95-outset {
-    border-top: 2px solid var(--color-sys-borderLight);
-    border-left: 2px solid var(--color-sys-borderLight);
-    border-bottom: 2px solid var(--color-sys-borderDark);
-    border-right: 2px solid var(--color-sys-borderDark);
-  }
-  
-  .win95-inset {
-    border-top: 2px solid var(--color-sys-border);
-    border-left: 2px solid var(--color-sys-border);
-    border-bottom: 2px solid var(--color-sys-borderLight);
-    border-right: 2px solid var(--color-sys-borderLight);
-    background-color: white;
-  }
-  
-  .win95-button {
-    @apply bg-sys-surface win95-outset text-sys-text font-sans focus:outline-none px-2 py-1 flex items-center justify-center text-xs;
-  }
-  .win95-button:active {
+@utility win95-outset {
+  border-top: 2px solid var(--color-sys-borderLight);
+  border-left: 2px solid var(--color-sys-borderLight);
+  border-bottom: 2px solid var(--color-sys-borderDark);
+  border-right: 2px solid var(--color-sys-borderDark);
+}
+
+@utility win95-inset {
+  border-top: 2px solid var(--color-sys-border);
+  border-left: 2px solid var(--color-sys-border);
+  border-bottom: 2px solid var(--color-sys-borderLight);
+  border-right: 2px solid var(--color-sys-borderLight);
+  background-color: white;
+}
+
+@utility win95-button {
+  @apply bg-sys-surface win95-outset text-sys-text font-sans focus:outline-none px-2 py-1 flex items-center justify-center text-xs;
+  &:active {
     border-top: 2px solid var(--color-sys-borderDark);
     border-left: 2px solid var(--color-sys-borderDark);
     border-bottom: 2px solid var(--color-sys-borderLight);
@@ -53,29 +51,30 @@
     padding-bottom: 3px;
     padding-right: 7px;
   }
-  
-  .win95-window {
-    @apply bg-sys-surface win95-outset flex flex-col font-sans p-1;
-  }
-  
-  .win95-titlebar {
-    @apply bg-sys-accent text-white font-bold px-1 py-0.5 flex justify-between items-center text-sm tracking-wide;
-  }
-  
-  .win95-groupbox {
-    @apply border-2 border-sys-borderLight relative mt-3 pt-3 pb-2 px-2;
-    box-shadow: -1px -1px 0 var(--color-sys-border);
-  }
-  
-  .win95-grouptitle {
-    @apply absolute -top-3 left-2 bg-sys-surface px-1 text-sys-text font-bold text-xs;
-  }
-  
-  .win95-input {
-    @apply win95-inset px-1 text-black text-xs focus:outline-none;
-    height: 20px;
-  }
 }
+
+@utility win95-window {
+  @apply bg-sys-surface win95-outset flex flex-col font-sans p-1;
+}
+
+@utility win95-titlebar {
+  @apply bg-sys-accent text-white font-bold px-1 py-0.5 flex justify-between items-center text-sm tracking-wide;
+}
+
+@utility win95-groupbox {
+  @apply border-2 border-sys-borderLight relative mt-3 pt-3 pb-2 px-2;
+  box-shadow: -1px -1px 0 var(--color-sys-border);
+}
+
+@utility win95-grouptitle {
+  @apply absolute -top-3 left-2 bg-sys-surface px-1 text-sys-text font-bold text-xs;
+}
+
+@utility win95-input {
+  @apply win95-inset px-1 text-black text-xs focus:outline-none;
+  height: 20px;
+}
+
 
 @layer base {
   body {
