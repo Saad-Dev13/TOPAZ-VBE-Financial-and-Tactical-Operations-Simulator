@@ -1,10 +1,10 @@
-# TOPAZ-VBE: Mimic Financial and Tactical Operations Simulator
+# TOPAZ-VBE: Financial and Tactical Operations Simulator
 
 ## Overview
 
 TOPAZ-VBE (Virtual Business Environment) is a high-fidelity, deterministic Mimic Financial and Tactical Operations Simulator engineered for academic and professional training in management sciences. It provides a granular, multi-dimensional simulation of a manufacturing enterprise, integrating real-time logistics, human resource management, dynamic market demand modeling, and full-cycle double-entry bookkeeping within a synchronized digital twin environment.
 
-This project is part of a research initiative in the Management Sciences Department of COMSATS University Islamabad.
+This project is part of a Project Assignment in the Management Sciences Department of COMSATS University Islamabad.
 
 ---
 
